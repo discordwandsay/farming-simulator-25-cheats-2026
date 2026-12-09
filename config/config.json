@@ -1,0 +1,16 @@
+{
+  "build": "cbze-12dcd3",
+  "stack": [
+    "lua",
+    "go",
+    "rust",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 775,
+  "rev": "6v3u-2a60"
+}
