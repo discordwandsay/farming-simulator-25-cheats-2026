@@ -1,0 +1,8 @@
+# cbze-12dcd3
+bin/
+Thumbs.db
+obj/
+luac.out
+*.exe
+*.log
+# 234c-1a2a
