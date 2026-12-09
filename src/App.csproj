@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>farming-simulator-25-notes-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# j89k-1f1e

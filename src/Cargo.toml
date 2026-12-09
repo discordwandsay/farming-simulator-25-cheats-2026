@@ -1,0 +1,7 @@
+[package]
+name = "farming_simulator_25_notes_2026"
+version = "0.1.3"
+edition = "2021"
+
+[dependencies]
+# bx33-88c4
